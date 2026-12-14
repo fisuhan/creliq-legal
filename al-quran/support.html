@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Al Quran</title>
+<meta name="description" content="Help and contact for the Al Quran app.">
+<style>
+:root {
+  --surface: #F5F5F3;
+  --card: #FFFFFF;
+  --text: #1C1C1A;
+  --secondary: #6B6B66;
+  --divider: #E4E4E0;
+  --accent: #862324;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #191918;
+    --card: #242422;
+    --text: #F2F2EF;
+    --secondary: #A3A39E;
+    --divider: #34342F;
+    --accent: #C9605F;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text);
+  font: 17px/1.6 "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 72px; }
+nav { display: flex; gap: 20px; margin-bottom: 40px; font-size: 15px; }
+nav a { color: var(--secondary); text-decoration: none; }
+nav a[aria-current="page"] { color: var(--accent); }
+h1, h2 { font-family: Literata, Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -0.02em; }
+h1 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 12px; }
+p, ul { margin: 0 0 16px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+.meta { color: var(--secondary); font-size: 15px; margin-bottom: 32px; }
+.card { background: var(--card); border-radius: 16px; padding: 20px 24px; margin: 24px 0; }
+.card ul { margin: 0; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--divider); color: var(--secondary); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Al Quran</a><a href="privacy.html">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
+
+<h1>Support</h1>
+<p class="meta">We read every message.</p>
+
+<div class="card">
+<p>Write to <a href="mailto:support@creliq.com?subject=Al%20Quran%20app">support@creliq.com</a>.</p>
+<p style="margin:0">If something looks wrong in the Arabic, a translation or a recitation, tell us the surah and ayah number so we can check it with the source.</p>
+</div>
+
+<h2>Common questions</h2>
+
+<p><strong>Do I need the internet?</strong><br>
+The first time you open the app it downloads the Quran text, so it needs a connection once. After that, reading works offline. Recitations stream from the internet unless you have downloaded them.</p>
+
+<p><strong>Does the app need an account?</strong><br>
+No. There is no sign in, and nothing you do leaves your phone. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<p><strong>How do I stop reminders?</strong><br>
+Open More, tap Reminder time, then Turn off reminder. You can also turn off notifications for Al Quran in the iPhone Settings app.</p>
+
+<p><strong>How do I free up space?</strong><br>
+Open More and tap Remove downloaded audio.</p>
+
+<p><strong>Recitation stops when I lock my phone.</strong><br>
+Recitation keeps playing in the background and on the Lock Screen. If it stops, update the app and write to us with your iPhone model.</p>
+
+<footer>Al Quran is made by Creliq. Quran data and fonts provided by Quran.Foundation.<br>© 2026 Creliq</footer>
+</main>
+</body>
+</html>
